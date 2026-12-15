@@ -1,0 +1,10 @@
+{
+  "id": "card-cutter",
+  "name": "CardMind",
+  "version": "1.0.0",
+  "apiVersion": 1,
+  "minAppVersion": "1.4.0",
+  "description": "idk bro why u here",
+  "entry": "plugin.js",
+  "permissions": ["network", "storage"]
+}
